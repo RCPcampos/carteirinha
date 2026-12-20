@@ -250,29 +250,27 @@ body {
   color: rgba(255,255,255,0.75);
 }
 
-.foto-pendente {
-  position: relative;
-  z-index: 2;
-  height: 100%;
-  min-height: 210px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  font-size: 13px;
-  color: rgba(255,255,255,0.85);
+.amostra .badge-curso {
+  font-size: 11px;
 }
 
-.foto-pendente span {
-  display: grid;
-  place-items: center;
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  border: 1px dashed rgba(255,255,255,0.5);
-  background: var(--glass-fill);
-  font: 42px var(--font-display);
+.amostra .nome-aluno {
+  text-wrap: balance;
+}
+
+@media (max-width: 699px) {
+  .amostra .foto-perfil {
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center top;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 849px) {
+  .amostra .conteudo {
+    min-width: 0;
+    padding-inline: 20px;
+  }
 }
 
 /* Informações — glass panel */
