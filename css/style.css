@@ -250,6 +250,12 @@ body {
   color: rgba(255,255,255,0.75);
 }
 
+.amostra .label-id {
+  font-size: 12px;
+  letter-spacing: .1em;
+  opacity: 1;
+}
+
 .amostra .badge-curso {
   font-size: 11px;
 }
